@@ -19,7 +19,7 @@ USE db_delivery_local;
 -- (itens de um pedido, historico de um pedido)
 -- ================================================================
 
-CREATE TABLE Clientes (
+CREATE TABLE Clientes  (
     id_cliente INT AUTO_INCREMENT PRIMARY KEY,
     nome VARCHAR(100) NOT NULL,
     telefone VARCHAR(20) NOT NULL,
