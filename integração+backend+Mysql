@@ -1,7 +1,7 @@
 # ============================================================
 # INTEGRACAO - BACKEND PYTHON + MYSQL
 # Turma: 4 Periodo de Sistema de Informacao
-# Equipe: Marcus Vinicius de Souza, Rafael Mendes da Paz, Ricardo Henrique dos Santos, Ronaldo da Silva Lima e Ytalo Emanuel Sanches Mondego
+# Equipe: Marcus Vinicius de Sousa Reis, Rafael Mendes da Paz, Ricardo Henrique dos Santos, Ronaldo da Silva Lima e Ytalo Emanuel Sanches Mondego
 # Banco base: db_delivery_01.sql - db_delivery_local
 # Como rodar: ver README (pip install -r requirements.txt e python app_integracao.py)
 # ============================================================
